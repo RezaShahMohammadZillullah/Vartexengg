@@ -1,0 +1,8 @@
+VARtex Engineering SEO deployment notes
+
+1. Replace the live index.html/about.html/approach.html/blog.html/contact.html with these optimized versions.
+2. Upload robots.txt and sitemap.xml to the website root.
+3. Keep the existing CSS, JavaScript and assets unchanged. No layout/design changes were made.
+4. Do NOT upload index(1).html; it is a duplicate source file, not a required website page.
+5. The sitemap references services.html, team.html and projects.html because those are linked from the site's navigation, but those source files were not included in the uploaded set. Optimize them before publishing if they exist on the live server.
+6. Submit https://www.vartexengg.com/sitemap.xml in Google Search Console and request indexing for the homepage and key pages.

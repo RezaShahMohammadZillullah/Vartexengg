@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="canonical" href="https://www.vartexengg.com/Projects/selima.html">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selima Medical College & Hospital (SMCHL) - Project Portfolio</title>
+    <style>
+        /* CSS Reset & Dark Theme Base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            /* Disable Text Selection */
+            -webkit-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        body {
+            background-color: #0b0f19; /* Dark Navy Background from SS */
+            color: #d1d5db; /* Light Gray Text */
+            line-height: 1.6;
+            padding: 30px 20px;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: 0 auto;
+            background: #111827; /* Slightly Lighter Dark Card */
+            padding: 40px;
+            border-radius: 16px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Header / Banner */
+        .header {
+            border-bottom: 1px solid rgba(229, 172, 66, 0.3);
+            padding-bottom: 25px;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #cca043; /* Gold Heading Accent */
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .header .meta-info {
+            display: flex;
+            gap: 25px;
+            font-weight: 500;
+            color: #9ca3af;
+            font-size: 14px;
+            flex-wrap: wrap;
+        }
+
+        .header .meta-info strong {
+            color: #e5e7eb;
+        }
+
+        /* Navigation Tabs */
+        .tab-menu {
+            display: flex;
+            border-bottom: 1px solid #1f2937;
+            margin-bottom: 30px;
+            overflow-x: auto;
+            gap: 10px;
+        }
+
+        .tab-btn {
+            padding: 12px 22px;
+            border: none;
+            background: none;
+            font-weight: 600;
+            font-size: 15px;
+            color: #9ca3af;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+            border-bottom: 3px solid transparent;
+            border-radius: 4px 4px 0 0;
+        }
+
+        .tab-btn:hover {
+            color: #cca043;
+            background: rgba(204, 160, 67, 0.05);
+        }
+
+        .tab-btn.active {
+            color: #cca043;
+            border-bottom: 3px solid #cca043;
+            background: rgba(204, 160, 67, 0.08);
+        }
+
+        /* Tab Content Panels */
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Content Typography */
+        h2 {
+            color: #cca043; /* Gold Subheadings */
+            font-size: 22px;
+            margin-bottom: 15px;
+            border-left: 4px solid #cca043;
+            padding-left: 12px;
+            font-weight: 600;
+        }
+
+        h3 {
+            color: #ffffff;
+            font-size: 18px;
+            margin-top: 20px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 18px;
+            color: #9ca3af;
+            text-align: justify;
+            font-size: 15px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #9ca3af;
+            font-size: 15px;
+        }
+
+        li strong {
+            color: #e5e7eb;
+        }
+
+        /* Dark Gold Highlight Box */
+        .highlight-box {
+            background-color: rgba(204, 160, 67, 0.1);
+            border-left: 4px solid #cca043;
+            color: #cca043;
+            padding: 14px 18px;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            font-size: 15px;
+        }
+
+        /* Footer Copyright Notice */
+        .footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #1f2937;
+            text-align: center;
+            font-size: 13px;
+            color: #6b7280;
+        }
+        /* ===== Header Navigation Fix ===== */
+
+.site-header {
+    margin-bottom: 30px;
+}
+
+.hdr-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand-logo {
+    height: 44px;
+    width: auto;
+}
+
+.nav {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+}
+.menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 12px;
+    border: 1px solid rgba(255,255,255,.25);
+    border-radius: 8px;
+    background: rgba(255,255,255,.08);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.mobile-nav {
+    display: none;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 4px 12px;
+    padding: 12px 18px 18px;
+    background: #09122a;
+    border-top: 1px solid rgba(255,255,255,.12);
+}
+.mobile-nav.open { display: grid; }
+.mobile-nav a {
+    display: block;
+    padding: 10px 8px;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+}
+.mobile-nav a.active, .mobile-nav a:hover { color: #cca043; background: rgba(255,255,255,.05); }
+.mobile-nav .mobile-nav-cta { grid-column: 1/-1; text-align:center; background:#c9a54c; color:#09122a; }
+@media (min-width: 1200px) {
+    .nav { display:flex; }
+    .menu-toggle, .mobile-nav { display:none !important; }
+}
+@media (max-width: 480px) {
+    .mobile-nav { grid-template-columns: 1fr; }
+}
+
+.nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav a:visited {
+    color: #ffffff;
+}
+
+.nav a:hover {
+    color: #cca043;
+}
+
+.nav a.active {
+    color: #cca043;
+}
+    
+/* Responsive main navigation: keep desktop links off narrow screens. */
+@media (max-width: 767px) {
+  .hdr-inner { min-height: 72px; height: auto; gap: 12px; }
+  .brand-logo { max-width: min(46vw, 180px); height: auto; max-height: 44px; }
+  .nav { display: none !important; }
+  .menu-toggle { display: inline-flex !important; flex: 0 0 auto; }
+  .mobile-nav { display: none; grid-template-columns: 1fr; }
+  .mobile-nav.open { display: grid !important; }
+  body { padding: 14px 10px; }
+  .container { padding: 22px 18px; }
+  .header h1 { font-size: clamp(24px, 6vw, 32px); overflow-wrap: anywhere; }
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .nav { display: none !important; }
+  .menu-toggle { display: inline-flex !important; }
+}
+
+    </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Project",
+      "name": "Selima Medical College & Hospital (SMCHL) Infrastructure Consultancy",
+      "url": "https://www.vartexengg.com/Projects/selima.html",
+      "description": "Ongoing turnkey hospital infrastructure consultancy, modular OT, and central medical gas pipeline system planning for Selima Medical College & Hospital in Bangladesh.",
+      "provider": {
+        "@type": "ProfessionalService",
+        "name": "Vartex Engineering",
+        "url": "https://www.vartexengg.com/"
+      }
+    }
+  ]
+}
+</script>
+</head>
+
+<body oncontextmenu="return false;">
+  <header class="site-header">
+    <div class="hdr-inner">
+      <a href="../index.html" class="brand"><img src="../assets/logo.png" alt="Vartex Engineering" class="brand-logo" height="44"></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="../index.html">Home</a><a href="../projects.html" class="active">Projects</a><a href="../contact.html">Contact</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-controls="mnav" aria-expanded="false" onclick="(function(b){var m=document.getElementById('mnav');var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu';})(this)">Menu</button>
+    </div>
+    <nav id="mnav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="../index.html">Home</a><a href="../about.html">About</a><a href="../services.html">Services</a><a href="../solar-energy-consultancy.html">Solar</a><a href="../approach.html">Approach</a><a href="../team.html">Team</a><a href="../projects.html" class="active">Projects</a><a href="../blog.html">Blog</a><a href="../contact.html">Contact</a><a href="../contact.html" class="mobile-nav-cta">Start a Project</a>
+    </nav>
+  </header>
+
+
+
+
+
+
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <h1>Selima Medical College & Hospital (SMCHL)</h1>
+            <div class="meta-info">
+                <span><strong>Facility Type:</strong> Multi-Specialty Tertiary Care & Teaching Hospital</span>
+                <span><strong>Capacity:</strong> 750 Beds</span>
+                <span><strong>Role:</strong> Lead Technical & Infrastructure Specialist</span>
+            </div>
+        </div>
+
+        <!-- Navigation Tabs -->
+        <div class="tab-menu">
+            <button class="tab-btn active" onclick="openTab(event, 'overview')">Project Overview</button>
+            <button class="tab-btn" onclick="openTab(event, 'need')">Need Assessment</button>
+            <button class="tab-btn" onclick="openTab(event, 'tech')">Technology Specs</button>
+            <button class="tab-btn" onclick="openTab(event, 'vendor')">Vendor & Procurement</button>
+            <button class="tab-btn" onclick="openTab(event, 'execution')">Installation & Simulation</button>
+            <button class="tab-btn" onclick="openTab(event, 'outcomes')">Role & Outcomes</button>
+        </div>
+
+        <!-- Tab 1: Project Overview -->
+        <div id="overview" class="tab-content active">
+            <h2>Executive Summary</h2>
+            <p>Selima Medical College & Hospital (SMCHL) is a flagship 750-bed multi-specialty healthcare and medical education establishment designed to deliver advanced tertiary care and clinical training. Developing an institution of this magnitude requires a highly sophisticated, interconnected, and reliable technical infrastructure capable of 24/7 continuous operation.</p>
+            <p>As the Lead Specialist for Hospital Infrastructure, our consultancy was entrusted with end-to-end engineering validation and technical governance across 14 critical utility, life safety, and technology packages. From initial design validation and accurate BOQ formulation to budget planning, vendor nomination, and meticulous shop drawing approvals, we ensured that every system meets international healthcare benchmarks (NFPA, HTM, ASHRAE) while remaining commercially optimized.</p>
+
+            <h3>Key Project Highlights</h3>
+            <ul>
+                <li><strong>Comprehensive Multi-System Scope:</strong> Technical validation and procurement oversight for Medical Gas Management (MGPS), HVAC, Pneumatic Tube Systems (PTS), Fire Safety, ELV networks, Access Control, CCTV, LAN, AV, and Automated Parking Management.</li>
+                <li><strong>Engineering Precision:</strong> Elimination of inter-system design clashes and spatial conflicts through rigorous pre-execution shop drawing audits.</li>
+                <li><strong>Value Engineering & Procurement:</strong> Precise BOQ preparation and technical bid evaluations (TBE) ensuring optimal capital expenditure without compromising clinical safety or quality.</li>
+                <li><strong>Academic Integration:</strong> Tailored IT and AV infrastructure design to support clinical simulation labs and live surgical broadcast environments for medical students.</li>
+            </ul>
+        </div>
+
+        <!-- Tab 2: Need Assessment -->
+        <div id="need" class="tab-content">
+            <h2>Need Assessment</h2>
+            <p>For the 750-bed SMCHL project, a rigorous Need Assessment was conducted to define technical specifications, enforce strict life safety standards, and optimize capital expenditure across core hospital utility and technology systems. The primary focus was ensuring seamless integration, operational reliability, and compliance for critical infrastructure—ranging from Medical Gas Management (MGPS) and high-efficiency HVAC to advanced ELV, Fire Safety, Pneumatic Tube Systems, and Smart Building Automation. This step laid the blueprint for precise BOQ preparation, vendor nomination, and shop drawing validation.</p>
+        </div>
+
+        <!-- Tab 3: Technology Specification -->
+        <div id="tech" class="tab-content">
+            <h2>Technology Specification</h2>
+            <div class="highlight-box">
+                <strong>Formulating Uncompromised Technical Standards</strong>
+            </div>
+            <p>We established rigorous, code-compliant technical specifications for high-reliability hospital utility and technology infrastructure. This included defining system architecture, redundancy parameters, material grades, and performance metrics for MGPS, HVAC (Laminar Airflow & Pressure Differentials), Pneumatic Tube Systems (PTS), Fire Management, ELV networks, Access Control, CCTV, AV, LAN, and Smart Parking Management—ensuring absolute alignment with global healthcare codes (NFPA, HTM, ASHRAE, ISO).</p>
+        </div>
+
+        <!-- Tab 4: Vendor Evaluation & Procurement -->
+        <div id="vendor" class="tab-content">
+            <h2>Vendor Evaluation</h2>
+            <div class="highlight-box">
+                <strong>Rigorous Technical & Operational Vetting</strong>
+            </div>
+            <p>To protect the project from substandard implementations, we conducted stringent Technical Bid Evaluations (TBE) and pre-qualification vetting for specialized vendors. Submissions were evaluated on equipment efficiency, life-cycle costs, compliance certifications, local maintenance capabilities, and track records in large-scale healthcare projects—ensuring only top-tier contractors were shortlisted.</p>
+
+            <h2 style="margin-top: 30px;">Procurement Support</h2>
+            <div class="highlight-box">
+                <strong>Optimized Procurement & Commercial Alignment</strong>
+            </div>
+            <p>We bridged the gap between engineering requirements and commercial execution. Our support encompassed strategic Budget Planning, BOQ verification, value engineering, and work order drafting. By facilitating transparent technical negotiations and contract structuring, we enabled the client to secure optimal commercial terms, long-term warranties, and clear SLAs without compromising quality.</p>
+        </div>
+
+        <!-- Tab 5: Installation & Clinical Simulation -->
+        <div id="execution" class="tab-content">
+            <h2>Installation / Pre-commissioning Oversight</h2>
+            <div class="highlight-box">
+                <strong>Quality Assurance & Shop Drawing Approvals</strong>
+            </div>
+            <p>We provided high-level technical oversight prior to site deployment by meticulously reviewing and approving shop drawings across all 14 infrastructure packages. Our pre-commissioning validation ensured spatial coordination, eliminated inter-system clashes (MEP vs. ELV/PTS/Gas), verified schematic integrity, and laid down strict pre-commissioning testing protocols for flawless physical execution.</p>
+
+            <h2 style="margin-top: 30px;">Clinical Simulation Environment</h2>
+            <div class="highlight-box">
+                <strong>Future-Ready Academic & Clinical Integration</strong>
+            </div>
+            <p>For SMCHL’s medical education wing, we engineered specialized infrastructure designs to support advanced clinical training facilities. This involved designing high-bandwidth Audio-Visual (AV) systems, specialized LAN infrastructure, and integrated access/CCTV controls tailored for live surgical broadcasting, auditorium streams, and interactive clinical simulation labs—fostering an immersive learning environment for future medical professionals.</p>
+        </div>
+
+        <!-- Tab 6: Consultant's Role & Project Outcome -->
+        <div id="outcomes" class="tab-content">
+            <h2>Consultant's Role</h2>
+            <div class="highlight-box">
+                <strong>Lead Infrastructure Specialist & Technical Authority</strong>
+            </div>
+            <p>Acting as the primary Technical & Infrastructure Consultant, our role was to serve as the client's expert authority across the project life cycle. We seamlessly integrated complex MEP, Medical Gas, Life Safety, and Smart ELV frameworks into a unified, high-performing ecosystem while managing vendor selection, cost control, and design compliance.</p>
+
+            <h2 style="margin-top: 30px;">Project Outcome</h2>
+            <div class="highlight-box">
+                <strong>A Fully Validated, High-Performance Healthcare Facility</strong>
+            </div>
+            <ul>
+                <li><strong>Zero Design Clashes:</strong> Comprehensive shop drawing validation ensured zero costly rework during physical installation.</li>
+                <li><strong>Cost Optimization:</strong> Accurate BOQ preparation and budget planning prevented capital expenditure overruns.</li>
+                <li><strong>Uncompromised Safety & Efficiency:</strong> Delivered an internationally compliant, resilient, and future-proof infrastructure blueprint for a modern 750-bed tertiary care and teaching hospital.</li>
+            </ul>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>&copy; 2026 Vartex Engineering. All Rights Reserved. Content protection enabled.</p>
+        </div>
+    </div>
+
+    <!-- Security & Interactivity Scripts -->
+    <script>
+        // Tab Switcher Functionality
+        function openTab(evt, tabName) {
+            var i, tabContent, tabBtns;
+            tabContent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabContent.length; i++) {
+                tabContent[i].classList.remove("active");
+            }
+            tabBtns = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tabBtns.length; i++) {
+                tabBtns[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+
+        // Anti-Copy & Anti-Inspection Security Scripts
+        document.addEventListener('contextmenu', function(e) { e.preventDefault(); });
+        document.addEventListener('copy', function(e) { e.preventDefault(); });
+        document.addEventListener('cut', function(e) { e.preventDefault(); });
+        document.addEventListener('dragstart', function(e) { e.preventDefault(); });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && (e.key === 'c' || e.key === 'u' || e.key === 's' || e.key === 'a' || e.key === 'p')) {
+                e.preventDefault();
+            }
+            if (e.keyCode === 123) { e.preventDefault(); }
+            if (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'J' || e.key === 'C')) {
+                e.preventDefault();
+            }
+        });
+    </script>
+<script src="../protect.js"></script>
+</body>
+</html>
